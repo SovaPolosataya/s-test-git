@@ -1,1 +1,0 @@
-Anashty Sul
